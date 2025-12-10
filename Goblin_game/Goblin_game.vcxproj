@@ -128,9 +128,6 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\..\Downloads\01_hello_SDL\01_hello_SDL\01_hello_SDL.cpp" />
-  </ItemGroup>
-  <ItemGroup>
     <Image Include="..\..\..\..\Downloads\background.bmp" />
     <Image Include="background.bmp" />
     <Image Include="default.bmp" />
@@ -140,6 +137,9 @@
     <Image Include="left.jpg" />
     <Image Include="right.bmp" />
     <Image Include="up.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="01_hello_SDL.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
